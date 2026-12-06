@@ -10,10 +10,6 @@
 - 🤖 I build personal projects with AI-powered tools like **Claude Code**, from idea to working code ⚡
 - 🎓 I'm professionally trained in using AI tools to boost development and productivity 🚀
 
-<p align="center"> 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=doriandevtech&show_icons=true&include_all_commits=true1count_private=true" alt="doriandevtech" /></p>
-</p>
-
 <h2 align="center">👋🏻 Let's 👨🏻‍💻 ! 👋🏻</h2>
 
 <!---
